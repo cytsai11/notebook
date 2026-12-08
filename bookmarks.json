@@ -3,14 +3,15 @@
   "bookmarks": [
     { "label": "Summaries", "page": 3, "color": "#B588F5" },
     { "label": "Contents", "page": 6, "color": "#FFD84D" },
-    { "label": "Judge's guide", "page": 9, "color": "#FF6B5E" },
-    { "label": "Introduction", "page": 14, "color": "#3EC79C" },
-    { "label": "Rules & strategy", "page": 33, "color": "#54A8F0" },
-    { "label": "Meeting logs", "page": 47, "color": "#FFD84D" },
-    { "label": "Gen 1 robot", "page": 72, "color": "#FF6B5E" },
-    { "label": "Gen 2 robot", "page": 181, "color": "#3EC79C" },
-    { "label": "Gen 3 robot", "page": 255, "color": "#54A8F0" },
-    { "label": "Competitions", "page": 305, "color": "#FFD84D" },
-    { "label": "Appendix", "page": 321, "color": "#FF6B5E" }
+    { "label": "Judge's guide", "page": 10, "color": "#FF6B5E" },
+    { "label": "Introduction", "page": 15, "color": "#3EC79C" },
+    { "label": "Rules & strategy", "page": 35, "color": "#54A8F0" },
+    { "label": "Meeting logs", "page": 50, "color": "#FFD84D" },
+    { "label": "Gen 1 robot", "page": 84, "color": "#FF6B5E" },
+    { "label": "Gen 2 robot", "page": 193, "color": "#3EC79C" },
+    { "label": "Gen 3 robot", "page": 275, "color": "#54A8F0" },
+    { "label": "Gen 4 robot", "page": 332, "color": "#FFD84D" },
+    { "label": "Competitions", "page": 389, "color": "#FF6B5E" },
+    { "label": "Appendix", "page": 418, "color": "#3EC79C" }
   ]
 }
